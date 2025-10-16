@@ -4,21 +4,6 @@
 
 ---
 
-<div class="nav-buttons">
-  <a class="nav-button" href="#-overview">Overview</a>
-  <a class="nav-button" href="#-key-features">Key Features</a>
-  <a class="nav-button" href="#-architecture">Architecture</a>
-  <a class="nav-button" href="#-repository-layout">Repository Layout</a>
-  <a class="nav-button" href="#-prerequisites">Prerequisites</a>
-  <a class="nav-button" href="#-webauthn-flow">WebAuthn Flow</a>
-  <a class="nav-button" href="#-pqc-verification-logic">PQC Verification Logic</a>
-  <a class="nav-button" href="#-fido-mds--metadata-handling">FIDO MDS</a>
-  <a class="nav-button" href="#-testing">Testing</a>
-  <a class="nav-button" href="#-cicd">CI/CD</a>
-</div>
-
----
-
 ## 📘 Overview
 
 The **Post-Quantum WebAuthn Platform** is a full-stack demonstration and testing framework designed to extend FIDO2/WebAuthn with **Post-Quantum Cryptography (PQC)**. It focuses on end-to-end flows (registration, authentication, attestation) that use PQ signature algorithms such as ML-DSA, powered by the [liboqs](https://openquantumsafe.org) library.
