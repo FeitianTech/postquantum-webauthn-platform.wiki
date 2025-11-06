@@ -1,17 +1,5 @@
 # Request Options Schemas
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/features.py](file://fido2/features.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-- [server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Schema Classes](#core-schema-classes)

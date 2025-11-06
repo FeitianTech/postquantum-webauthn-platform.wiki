@@ -1,12 +1,5 @@
 # MDS UI State Management
 
-<cite>
-**Referenced Files in This Document**   
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [mds-constants.js](file://server/server/static/scripts/advanced/mds-constants.js)
-- [mds-utils.js](file://server/server/static/scripts/advanced/mds-utils.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [MDS State Object Structure](#mds-state-object-structure)

@@ -1,16 +1,5 @@
 # Simple Authentication Flows
 
-<cite>
-**Referenced Files in This Document**
-- [simple.py](file://server/server/routes/simple.py)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [config.py](file://server/server/config.py)
-- [app.py](file://server/server/app.py)
-- [server.py](file://fido2/server.py)
-- [test_server.py](file://tests/test_server.py)
-- [test_credentials.py](file://tests/device/test_credentials.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

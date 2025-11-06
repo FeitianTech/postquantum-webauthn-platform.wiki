@@ -1,14 +1,5 @@
 # MDS Data Loading and Caching System
 
-<cite>
-**Referenced Files in This Document**
-- [mds-lazy-loader.js](file://server/server/static/scripts/advanced/mds-lazy-loader.js)
-- [metadata.py](file://server/server/metadata.py)
-- [mds3.py](file://fido2/mds3.py)
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [mds-utils.js](file://server/server/static/scripts/advanced/mds-utils.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

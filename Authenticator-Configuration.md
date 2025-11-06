@@ -1,15 +1,5 @@
 # Authenticator Configuration Extension
 
-<cite>
-**Referenced Files in This Document**
-- [config.py](file://fido2/ctap2/config.py)
-- [test_config.py](file://tests/device/test_config.py)
-- [extensions.py](file://fido2/ctap2/extensions.py)
-- [base.py](file://fido2/ctap2/base.py)
-- [cbor.py](file://fido2/cbor.py)
-- [pin.py](file://fido2/ctap2/pin.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

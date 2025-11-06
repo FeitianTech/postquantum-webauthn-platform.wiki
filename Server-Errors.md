@@ -1,17 +1,5 @@
 # Server Errors
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/decoder/decode.py](file://server/server/decoder/decode.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Error Handling Architecture](#error-handling-architecture)

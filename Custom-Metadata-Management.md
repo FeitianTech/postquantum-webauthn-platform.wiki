@@ -1,16 +1,5 @@
 # Custom Metadata Management System
 
-<cite>
-**Referenced Files in This Document**
-- [mds-constants.js](file://server/server/static/scripts/advanced/mds-constants.js)
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [general.py](file://server/server/routes/general.py)
-- [metadata.py](file://server/server/metadata.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [mds-content.html](file://server/server/static/templates/advanced/mds-content.html)
-- [test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

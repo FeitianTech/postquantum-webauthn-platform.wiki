@@ -1,19 +1,5 @@
 # CTAP2 Commands
 
-<cite>
-**Referenced Files in This Document**   
-- [base.py](file://fido2/ctap2/base.py)
-- [pin.py](file://fido2/ctap2/pin.py)
-- [config.py](file://fido2/ctap2/config.py)
-- [credman.py](file://fido2/ctap2/credman.py)
-- [blob.py](file://fido2/ctap2/blob.py)
-- [bio.py](file://fido2/ctap2/bio.py)
-- [extensions.py](file://fido2/ctap2/extensions.py)
-- [ctap.py](file://fido2/ctap.py)
-- [hid/__init__.py](file://fido2/hid/__init__.py)
-- [test_ctap2.py](file://tests/test_ctap2.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CMD Enum Constants](#cmd-enum-constants)

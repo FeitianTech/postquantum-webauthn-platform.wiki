@@ -1,18 +1,5 @@
 # Data Encoding Utilities
 
-<cite>
-**Referenced Files in This Document**
-- [webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-- [codec.js](file://server/server/static/scripts/decoder/codec.js)
-- [decode.py](file://server/server/decoder/decode.py)
-- [encode.py](file://server/server/decoder/encode.py)
-- [state.js](file://server/server/static/scripts/shared/state.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [advanced.py](file://server/server/routes/advanced.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

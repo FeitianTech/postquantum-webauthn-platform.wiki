@@ -1,16 +1,5 @@
 # Storage & Persistence
 
-<cite>
-**Referenced Files in This Document**   
-- [storage.py](file://server/server/storage.py)
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [credential_artifacts.py](file://server/server/credential_artifacts.py)
-- [device_logs.py](file://server/server/device_logs.py)
-- [config.py](file://server/server/config.py)
-- [metadata.py](file://server/server/metadata.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Data Models](#data-models)

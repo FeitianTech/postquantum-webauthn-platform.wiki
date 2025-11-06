@@ -1,24 +1,5 @@
 # Advanced Authentication Interface
 
-<cite>
-**Referenced Files in This Document**
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-- [mds-dropdown.js](file://server/server/static/scripts/advanced/mds-dropdown.js)
-- [mds-lazy-loader.js](file://server/server/static/scripts/advanced/mds-lazy-loader.js)
-- [forms.js](file://server/server/static/scripts/advanced/forms.js)
-- [hints.js](file://server/server/static/scripts/advanced/hints.js)
-- [constants.js](file://server/server/static/scripts/advanced/constants.js)
-- [mds-utils.js](file://server/server/static/scripts/advanced/mds-utils.js)
-- [auth-debug.js](file://server/server/static/scripts/shared/auth-debug.js)
-- [json-editor-utils.js](file://server/server/static/scripts/advanced/json-editor-utils.js)
-- [credential-utils.js](file://server/server/static/scripts/advanced/credential-utils.js)
-- [exclude-credentials.js](file://server/server/static/scripts/advanced/exclude-credentials.js)
-- [display-utils.js](file://server/server/static/scripts/advanced/display-utils.js)
-- [settings-nav.js](file://server/server/static/scripts/advanced/settings-nav.js)
-- [advanced.py](file://server/server/routes/advanced.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

@@ -1,20 +1,5 @@
 # Testing Strategy
 
-<cite>
-**Referenced Files in This Document**   
-- [test_cose.py](file://tests/test_cose.py)
-- [test_cbor.py](file://tests/test_cbor.py)
-- [test_ctap2.py](file://tests/test_ctap2.py)
-- [test_clientpin.py](file://tests/device/test_clientpin.py)
-- [test_credentials.py](file://tests/device/test_credentials.py)
-- [test_credman.py](file://tests/device/test_credman.py)
-- [test_largeblobs.py](file://tests/device/test_largeblobs.py)
-- [test_credblob.py](file://tests/device/test_credblob.py)
-- [conftest.py](file://tests/conftest.py)
-- [device/conftest.py](file://tests/device/conftest.py)
-- [cloudbuild.yaml](file://cloudbuild.yaml)
-</cite>
-
 ## Table of Contents
 1. [Unit Testing Approach](#unit-testing-approach)
 2. [Integration Testing Methodology](#integration-testing-methodology)

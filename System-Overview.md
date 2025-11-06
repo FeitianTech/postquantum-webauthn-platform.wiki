@@ -1,23 +1,5 @@
 # System Overview
 
-<cite>
-**Referenced Files in This Document**
-- [server/app.py](file://server/server/app.py)
-- [server/server/__init__.py](file://server/server/__init__.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [server/server/static/scripts/main.js](file://server/server/static/scripts/main.js)
-- [server/server/static/scripts/simple/auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [server/server/static/scripts/advanced/auth-advanced.js](file://server/server/server/static/scripts/advanced/auth-advanced.js)
-- [requirements.txt](file://requirements.txt)
-- [Dockerfile](file://Dockerfile)
-- [render.yaml](file://render.yaml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

@@ -1,20 +1,5 @@
 # Storage Backend
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [server/server/device_logs.py](file://server/server/device_logs.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/github_client.py](file://server/server/github_client.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [tests/test_storage.py](file://tests/test_storage.py)
-- [tests/test_cloud_storage.py](file://tests/test_cloud_storage.py)
-- [tests/test_device_logs.py](file://tests/test_device_logs.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Dual-Layer Architecture](#dual-layer-architecture)

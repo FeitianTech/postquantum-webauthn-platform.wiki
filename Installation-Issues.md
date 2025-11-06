@@ -1,19 +1,5 @@
 # Installation Issues
 
-<cite>
-**Referenced Files in This Document**
-- [pyproject.toml](file://pyproject.toml)
-- [Dockerfile](file://Dockerfile)
-- [requirements.txt](file://requirements.txt)
-- [server/pyproject.toml](file://server/pyproject.toml)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [prebuilt_liboqs/linux-x86_64/liboqs_python-0.14.0-py3-none-any.whl](file://prebuilt_liboqs/linux-x86_64/liboqs_python-0.14.0-py3-none-any.whl)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h)
-- [cloudbuild.yaml](file://cloudbuild.yaml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Common Installation Problems](#common-installation-problems)

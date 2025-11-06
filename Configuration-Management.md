@@ -1,18 +1,5 @@
 # Configuration Management
 
-<cite>
-**Referenced Files in This Document**
-- [config.py](file://server/server/config.py)
-- [startup.py](file://server/server/startup.py)
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [storage.py](file://server/server/storage.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [pqc.py](file://server/server/pqc.py)
-- [app.py](file://server/server/app.py)
-- [requirements.txt](file://requirements.txt)
-- [pyproject.toml](file://server/pyproject.toml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Configuration Architecture](#configuration-architecture)

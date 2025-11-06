@@ -1,17 +1,5 @@
 # Post-Quantum Cryptography Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [server/pqc.py](file://server/pqc.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig.h)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqs.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqs.h)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [Dockerfile](file://Dockerfile)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

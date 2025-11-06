@@ -1,20 +1,5 @@
 # CSS Styling System
 
-<cite>
-**Referenced Files in This Document**   
-- [base.css](file://server/server/static/styles/shared/base.css)
-- [layout.css](file://server/server/static/styles/shared/layout.css)
-- [modals.css](file://server/server/static/styles/shared/modals.css)
-- [main.css](file://server/server/static/styles/advanced/main.css)
-- [mds.css](file://server/server/static/styles/advanced/mds.css)
-- [overview.css](file://server/server/static/styles/advanced/mds/overview.css)
-- [detail.css](file://server/server/static/styles/advanced/mds/detail.css)
-- [table.css](file://server/server/static/styles/advanced/mds/table.css)
-- [modal.css](file://server/server/static/styles/advanced/mds/modal.css)
-- [info-responsive.css](file://server/server/static/styles/shared/info-responsive.css)
-- [text-selectability.css](file://server/server/static/styles/shared/text-selectability.css)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CSS Organization and Structure](#css-organization-and-structure)

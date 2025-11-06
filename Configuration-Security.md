@@ -1,18 +1,5 @@
 # Configuration Security
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/config.py](file://server/server/config.py)
-- [fido2/features.py](file://fido2/features.py)
-- [Dockerfile](file://Dockerfile)
-- [render.yaml](file://render.yaml)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [requirements.txt](file://requirements.txt)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Secret Key Management](#secret-key-management)

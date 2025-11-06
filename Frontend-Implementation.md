@@ -1,24 +1,5 @@
 # Frontend Implementation
 
-<cite>
-**Referenced Files in This Document**   
-- [main.js](file://server/server/static/scripts/main.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [state.js](file://server/server/static/scripts/shared/state.js)
-- [ui.js](file://server/server/static/scripts/shared/ui.js)
-- [credential-display.js](file://server/server/static/scripts/advanced/credential-display.js)
-- [json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [index.html](file://server/server/static/templates/index.html)
-- [tab.html](file://server/server/static/templates/simple/tab.html)
-- [main.css](file://server/server/static/styles/advanced/main.css)
-- [base.css](file://server/server/static/styles/shared/base.css)
-- [constants.js](file://server/server/static/scripts/advanced/constants.js)
-- [display-utils.js](file://server/server/static/scripts/advanced/display-utils.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [JavaScript Architecture](#javascript-architecture)

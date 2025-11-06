@@ -1,19 +1,5 @@
 # Flask Application Structure
 
-<cite>
-**Referenced Files in This Document**   
-- [app.py](file://server/server/app.py)
-- [config.py](file://server/server/config.py)
-- [startup.py](file://server/server/startup.py)
-- [routes/general.py](file://server/server/routes/general.py)
-- [routes/advanced.py](file://server/server/routes/advanced.py)
-- [routes/simple.py](file://server/server/routes/simple.py)
-- [storage.py](file://server/server/storage.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [pqc.py](file://server/server/pqc.py)
-- [metadata.py](file://server/server/metadata.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

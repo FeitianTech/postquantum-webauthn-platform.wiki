@@ -1,19 +1,5 @@
 # Authentication Security
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/server.py](file://fido2/server.py)
-- [fido2/rpid.py](file://fido2/rpid.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/static/scripts/advanced/forms.js](file://server/server/static/scripts/advanced/forms.js)
-- [server/server/static/templates/advanced/tab.html](file://server/server/static/templates/advanced/tab.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Challenge Generation and Replay Attack Protection](#challenge-generation-and-replay-attack-protection)

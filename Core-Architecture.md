@@ -1,24 +1,5 @@
 # Core Architecture
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/app.py](file://server/server/app.py)
-- [fido2/__init__.py](file://fido2/__init__.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/features.py](file://fido2/features.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/config.py](file://server/server/config.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/storage.py](file://server/server/storage.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Overview](#system-overview)

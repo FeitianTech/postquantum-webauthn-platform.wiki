@@ -1,13 +1,5 @@
 # macOS HID Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/hid/macos.py](file://fido2/hid/macos.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/hid/__init__.py](file://fido2/hid/__init__.py)
-- [tests/device/test_hid.py](file://tests/device/test_hid.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

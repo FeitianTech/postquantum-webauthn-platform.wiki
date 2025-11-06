@@ -1,15 +1,5 @@
 # Form Handling and Input Validation System
 
-<cite>
-**Referenced Files in This Document**
-- [forms.js](file://server/server/static/scripts/advanced/forms.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-- [json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-- [json-editor-utils.js](file://server/server/static/scripts/advanced/json-editor-utils.js)
-- [credential-utils.js](file://server/server/static/scripts/advanced/credential-utils.js)
-- [hints.js](file://server/server/static/scripts/advanced/hints.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

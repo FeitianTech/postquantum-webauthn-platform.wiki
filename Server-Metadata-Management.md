@@ -1,14 +1,5 @@
 # Server Metadata Management
 
-<cite>
-**Referenced Files in This Document**   
-- [metadata.py](file://server/server/metadata.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [config.py](file://server/server/config.py)
-- [test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-- [test_metadata_bootstrap.py](file://tests/test_metadata_bootstrap.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Caching Mechanism](#caching-mechanism)

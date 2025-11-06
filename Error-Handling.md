@@ -1,19 +1,5 @@
 # Error Handling
 
-<cite>
-**Referenced Files in This Document**   
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [attestation.py](file://server/server/attestation.py)
-- [simple.py](file://server/server/routes/simple.py)
-- [general.py](file://server/server/routes/general.py)
-- [config.py](file://server/server/config.py)
-- [client.py](file://fido2/client/__init__.py)
-- [ctap.py](file://fido2/ctap.py)
-- [server.py](file://fido2/server.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Error Response Format](#error-response-format)

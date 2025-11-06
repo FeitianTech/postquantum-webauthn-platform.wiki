@@ -1,21 +1,5 @@
 # FIDO2 Protocol Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap2/__init__.py](file://fido2/ctap2/__init__.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/ctap2/bio.py](file://fido2/ctap2/bio.py)
-- [fido2/ctap2/pin.py](file://fido2/ctap2/pin.py)
-- [fido2/ctap2/blob.py](file://fido2/ctap2/blob.py)
-- [fido2/ctap2/config.py](file://fido2/ctap2/config.py)
-- [fido2/ctap2/extensions.py](file://fido2/ctap2/extensions.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [tests/test_ctap2.py](file://tests/test_ctap2.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

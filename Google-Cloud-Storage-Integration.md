@@ -1,16 +1,5 @@
 # Google Cloud Storage Integration
 
-<cite>
-**Referenced Files in This Document**
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [storage.py](file://server/server/storage.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [credential_artifacts.py](file://server/server/credential_artifacts.py)
-- [metadata.py](file://server/server/metadata.py)
-- [test_cloud_storage.py](file://tests/test_cloud_storage.py)
-- [requirements.txt](file://requirements.txt)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

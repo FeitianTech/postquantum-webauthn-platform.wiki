@@ -1,18 +1,5 @@
 # Installation & Setup
 
-<cite>
-**Referenced Files in This Document**   
-- [requirements.txt](file://requirements.txt)
-- [Dockerfile](file://Dockerfile)
-- [render.yaml](file://render.yaml)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [README.adoc](file://README.adoc)
-</cite>
-
 ## Table of Contents
 1. [Local Development Setup](#local-development-setup)
 2. [Docker Containerization](#docker-containerization)

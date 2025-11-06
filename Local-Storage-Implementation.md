@@ -1,16 +1,5 @@
 # Local Storage Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [server/storage.py](file://server/server/storage.py)
-- [server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [server/credential_artifacts.py](file://server/server/credential_artifacts.py)
-- [server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/config.py](file://server/server/config.py)
-- [tests/test_storage.py](file://tests/test_storage.py)
-- [tests/test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

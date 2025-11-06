@@ -1,20 +1,5 @@
 # Security Considerations
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/server.py](file://fido2/server.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [tests/test_server.py](file://tests/test_server.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Cryptographic Best Practices](#cryptographic-best-practices)

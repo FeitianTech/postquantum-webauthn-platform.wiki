@@ -1,21 +1,5 @@
 # Server Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [app.py](file://server/server/app.py)
-- [config.py](file://server/server/config.py)
-- [simple.py](file://server/server/routes/simple.py)
-- [advanced.py](file://server/server/routes/advanced.py)
-- [general.py](file://server/server/routes/general.py)
-- [storage.py](file://server/server/storage.py)
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [attestation.py](file://server/server/attestation.py)
-- [startup.py](file://server/server/startup.py)
-- [decode.py](file://server/server/decoder/decode.py)
-- [encode.py](file://server/server/decoder/encode.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Application Architecture](#application-architecture)

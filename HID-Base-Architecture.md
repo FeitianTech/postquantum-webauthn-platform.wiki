@@ -1,17 +1,5 @@
 # HID Base Architecture
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/hid/__init__.py](file://fido2/hid/__init__.py)
-- [fido2/hid/linux.py](file://fido2/hid/linux.py)
-- [fido2/hid/windows.py](file://fido2/hid/windows.py)
-- [fido2/hid/macos.py](file://fido2/hid/macos.py)
-- [fido2/hid/netbsd.py](file://fido2/hid/netbsd.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [tests/test_hid.py](file://tests/test_hid.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

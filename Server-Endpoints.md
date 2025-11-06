@@ -1,18 +1,5 @@
 # Server Endpoints
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/static/scripts/simple/auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [server/server/static/scripts/advanced/auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [API Architecture Overview](#api-architecture-overview)

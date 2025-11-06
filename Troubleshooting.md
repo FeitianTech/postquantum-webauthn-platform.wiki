@@ -1,23 +1,5 @@
 # Troubleshooting
 
-<cite>
-**Referenced Files in This Document**
-- [app.py](file://server/server/app.py)
-- [config.py](file://server/server/config.py)
-- [startup.py](file://server/server/startup.py)
-- [device_logs.py](file://server/server/device_logs.py)
-- [mds3.py](file://fido2/mds3.py)
-- [base.py](file://fido2/hid/base.py)
-- [ctap.py](file://fido2/ctap.py)
-- [storage.py](file://server/server/storage.py)
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [pqc.py](file://server/server/pqc.py)
-- [attestation.py](file://server/server/attestation.py)
-- [test_storage.py](file://tests/test_storage.py)
-- [github_client.py](file://server/server/github_client.py)
-- [requirements.txt](file://requirements.txt)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Common Installation Issues](#common-installation-issues)

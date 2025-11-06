@@ -1,16 +1,5 @@
 # Simple Authentication Interface API Documentation
 
-<cite>
-**Referenced Files in This Document**
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [simple.py](file://server/server/routes/simple.py)
-- [webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [tab.html](file://server/server/static/templates/simple/tab.html)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [local-storage.js](file://server/server/static/scripts/shared/local-storage.js)
-- [analyze-browser.js](file://server/server/static/scripts/shared/analyze-browser.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

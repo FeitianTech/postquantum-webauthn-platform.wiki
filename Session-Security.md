@@ -1,16 +1,5 @@
 # Session Security
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [server/server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [tests/test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Session Architecture Overview](#session-architecture-overview)

@@ -1,14 +1,5 @@
 # Fallback to Classical Cryptography
 
-<cite>
-**Referenced Files in This Document**   
-- [fido2/features.py](file://fido2/features.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/config.py](file://server/server/config.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Conditional Logic in pqc.py](#conditional-logic-in-pqc.py)

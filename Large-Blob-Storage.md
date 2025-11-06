@@ -1,14 +1,5 @@
 # Large Blob Storage
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap2/blob.py](file://fido2/ctap2/blob.py)
-- [fido2/ctap2/extensions.py](file://fido2/ctap2/extensions.py)
-- [fido2/ctap2/pin.py](file://fido2/ctap2/pin.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [tests/device/test_largeblobs.py](file://tests/device/test_largeblobs.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

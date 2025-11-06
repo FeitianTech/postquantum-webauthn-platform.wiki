@@ -1,17 +1,5 @@
 # Credential Artifacts Management
 
-<cite>
-**Referenced Files in This Document**   
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/mds3.py](file://fido2/mds3.py)
-- [server/server/credential_artifacts.py](file://server/server/credential_artifacts.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/server/static/scripts/shared/credential-artifacts-client.js](file://server/server/static/scripts/shared/credential-artifacts-client.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Data Structures](#core-data-structures)

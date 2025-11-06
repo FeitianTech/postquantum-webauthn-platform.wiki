@@ -1,20 +1,5 @@
 # Project Overview
 
-<cite>
-**Referenced Files in This Document**   
-- [app.py](file://server/server/app.py)
-- [webauthn.py](file://fido2/webauthn.py)
-- [pqc.py](file://server/server/pqc.py)
-- [config.py](file://server/server/config.py)
-- [simple.py](file://server/server/routes/simple.py)
-- [advanced.py](file://server/server/routes/advanced.py)
-- [main.js](file://server/server/static/scripts/main.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [mds3.py](file://fido2/mds3.py)
-- [liboqs](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqs.h)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Goals and Target Audience](#core-goals-and-target-audience)

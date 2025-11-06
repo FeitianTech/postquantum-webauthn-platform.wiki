@@ -1,16 +1,5 @@
 # Design Patterns and Abstractions
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/features.py](file://fido2/features.py)
-- [fido2/ctap2/extensions.py](file://fido2/ctap2/extensions.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-- [tests/test_ctap2.py](file://tests/test_ctap2.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Data Class Mapping Pattern](#data-class-mapping-pattern)

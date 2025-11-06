@@ -1,20 +1,5 @@
 # Authentication Flows
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/server.py](file://fido2/server.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/client/__init__.py](file://fido2/client/__init__.py)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-- [tests/test_ctap2.py](file://tests/test_ctap2.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/static/scripts/simple/auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [fido2/hid/__init__.py](file://fido2/hid/__init__.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Data Models](#core-data-models)

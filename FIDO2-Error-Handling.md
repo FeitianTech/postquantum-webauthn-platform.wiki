@@ -1,16 +1,5 @@
 # Error Handling
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/client/__init__.py](file://fido2/client/__init__.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/hid/__init__.py](file://fido2/hid/__init__.py)
-- [tests/test_ctap2.py](file://tests/test_ctap2.py)
-- [tests/test_hid.py](file://tests/test_hid.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CTAP2 Error Classification](#ctap2-error-classification)

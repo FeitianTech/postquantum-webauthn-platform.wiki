@@ -1,18 +1,5 @@
 # PQC Algorithm Detection and Selection
 
-<cite>
-**Referenced Files in This Document**
-- [server/pqc.py](file://server/server/pqc.py)
-- [fido2/features.py](file://fido2/features.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig.h)
-- [pyproject.toml](file://pyproject.toml)
-- [requirements.txt](file://requirements.txt)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

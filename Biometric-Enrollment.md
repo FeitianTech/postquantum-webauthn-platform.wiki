@@ -1,16 +1,5 @@
 # Biometric Enrollment Extension
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap2/bio.py](file://fido2/ctap2/bio.py)
-- [fido2/ctap2/extensions.py](file://fido2/ctap2/extensions.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [tests/device/test_bioenroll.py](file://tests/device/test_bioenroll.py)
-- [fido2/ctap2/config.py](file://fido2/ctap2/config.py)
-- [fido2/mds3.py](file://fido2/mds3.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

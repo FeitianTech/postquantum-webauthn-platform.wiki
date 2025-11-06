@@ -1,17 +1,5 @@
 # Data Encoding & Transformation
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [server/static/scripts/shared/webauthn-json.browser-ponyfill.js](file://server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [server/server/decoder/encode.py](file://server/server/decoder/encode.py)
-- [server/server/decoder/decode.py](file://server/server/decoder/decode.py)
-- [tests/test_cbor.py](file://tests/test_cbor.py)
-- [tests/test_utils.py](file://tests/test_utils.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CBOR Encoding/Decoding Implementation](#cbor-encodingdecoding-implementation)

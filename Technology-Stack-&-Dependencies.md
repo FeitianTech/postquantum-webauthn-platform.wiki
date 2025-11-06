@@ -1,24 +1,5 @@
 # Technology Stack & Dependencies
 
-<cite>
-**Referenced Files in This Document**   
-- [requirements.txt](file://requirements.txt)
-- [pyproject.toml](file://pyproject.toml)
-- [server/pyproject.toml](file://server/pyproject.toml)
-- [Dockerfile](file://Dockerfile)
-- [render.yaml](file://render.yaml)
-- [server/pqc.py](file://server/server/pqc.py)
-- [server/app.py](file://server/server/app.py)
-- [server/config.py](file://server/server/config.py)
-- [server/routes/general.py](file://server/server/routes/general.py)
-- [server/decoder/decode.py](file://server/server/decoder/decode.py)
-- [server/decoder/encode.py](file://server/server/decoder/encode.py)
-- [server/static/scripts/shared/webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [server/static/scripts/decoder/codec.js](file://server/server/static/scripts/decoder/codec.js)
-- [fido2/cose.py](file://fido2/cose.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-</cite>
-
 ## Table of Contents
 1. [Core Technology Stack](#core-technology-stack)
 2. [Python Dependencies](#python-dependencies)

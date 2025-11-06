@@ -1,14 +1,5 @@
 # Advanced Configuration Flow Endpoints
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/static/cose-algorithm-support.json](file://server/server/static/cose-algorithm-support.json)
-- [server/server/static/scripts/advanced/json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Endpoint Overview](#endpoint-overview)

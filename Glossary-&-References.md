@@ -1,19 +1,5 @@
 # Glossary & References
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/mds3.py](file://fido2/mds3.py)
-- [server/pqc.py](file://server/pqc.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [README.adoc](file://README.adoc)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Acronyms and Definitions](#core-acronyms-and-definitions)

@@ -1,15 +1,5 @@
 # CBOR Encoding/Decoding
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [tests/test_cbor.py](file://tests/test_cbor.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [server/server/decoder/encode.py](file://server/server/decoder/encode.py)
-- [server/server/decoder/decode.py](file://server/server/decoder/decode.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CBOR Implementation Overview](#cbor-implementation-overview)

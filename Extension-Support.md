@@ -1,15 +1,5 @@
 # Extension Support
 
-<cite>
-**Referenced Files in This Document**   
-- [bio.py](file://fido2/ctap2/bio.py)
-- [pin.py](file://fido2/ctap2/pin.py)
-- [blob.py](file://fido2/ctap2/blob.py)
-- [config.py](file://fido2/ctap2/config.py)
-- [extensions.py](file://fido2/ctap2/extensions.py)
-- [base.py](file://fido2/ctap2/base.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Extension Negotiation and Enablement](#extension-negotiation-and-enablement)

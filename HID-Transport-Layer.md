@@ -1,19 +1,5 @@
 # HID Transport Layer Architecture Documentation
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/hid/__init__.py](file://fido2/hid/__init__.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/hid/linux.py](file://fido2/hid/linux.py)
-- [fido2/hid/macos.py](file://fido2/hid/macos.py)
-- [fido2/hid/windows.py](file://fido2/hid/windows.py)
-- [fido2/hid/freebsd.py](file://fido2/hid/freebsd.py)
-- [fido2/hid/netbsd.py](file://fido2/hid/netbsd.py)
-- [fido2/hid/openbsd.py](file://fido2/hid/openbsd.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [tests/test_hid.py](file://tests/test_hid.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

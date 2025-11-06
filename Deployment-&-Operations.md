@@ -1,19 +1,5 @@
 # Deployment & Operations
 
-<cite>
-**Referenced Files in This Document**   
-- [Dockerfile](file://Dockerfile)
-- [render.yaml](file://render.yaml)
-- [cloudbuild.yaml](file://cloudbuild.yaml)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/cloud_storage.py](file://server/server/cloud_storage.py)
-- [server/server/device_logs.py](file://server/server/device_logs.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-</cite>
-
 ## Table of Contents
 1. [Containerization Strategy](#containerization-strategy)
 2. [Cloud Deployment with Render](#cloud-deployment-with-render)

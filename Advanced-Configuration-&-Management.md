@@ -1,19 +1,5 @@
 # Advanced Configuration & Management
 
-<cite>
-**Referenced Files in This Document**
-- [advanced.py](file://server/server/routes/advanced.py)
-- [config.py](file://fido2/ctap2/config.py)
-- [credman.py](file://fido2/ctap2/credman.py)
-- [bio.py](file://fido2/ctap2/bio.py)
-- [extensions.py](file://fido2/ctap2/extensions.py)
-- [blob.py](file://fido2/ctap2/blob.py)
-- [pin.py](file://fido2/ctap2/pin.py)
-- [base.py](file://fido2/ctap2/base.py)
-- [general.py](file://server/server/routes/general.py)
-- [mds3.py](file://fido2/mds3.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

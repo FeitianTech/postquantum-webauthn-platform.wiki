@@ -1,15 +1,5 @@
 # PIN/UV Authentication Extension
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap2/pin.py](file://fido2/ctap2/pin.py)
-- [tests/device/test_clientpin.py](file://tests/device/test_clientpin.py)
-- [fido2/ctap2/extensions.py](file://fido2/ctap2/extensions.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

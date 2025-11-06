@@ -1,14 +1,5 @@
 # MDS Filtering and Search System Documentation
 
-<cite>
-**Referenced Files in This Document**
-- [mds-dropdown.js](file://server/server/static/scripts/advanced/mds-dropdown.js)
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [mds-utils.js](file://server/server/static/scripts/advanced/mds-utils.js)
-- [mds-constants.js](file://server/server/static/scripts/advanced/mds-constants.js)
-- [mds-content.html](file://server/server/static/templates/advanced/mds-content.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

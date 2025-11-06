@@ -1,19 +1,5 @@
 # UI Components
 
-<cite>
-**Referenced Files in This Document**
-- [credential-display.js](file://server/server/static/scripts/advanced/credential-display.js)
-- [exclude-credentials.js](file://server/server/static/scripts/advanced/exclude-credentials.js)
-- [json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-- [json-editor-utils.js](file://server/server/static/scripts/advanced/json-editor-utils.js)
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [mds-dropdown.js](file://server/server/static/scripts/advanced/mds-dropdown.js)
-- [mds-lazy-loader.js](file://server/server/static/scripts/advanced/mds-lazy-loader.js)
-- [settings-nav.js](file://server/server/static/scripts/advanced/settings-nav.js)
-- [codec.js](file://server/server/static/scripts/decoder/codec.js)
-- [tab.html](file://server/server/static/templates/decoder/tab.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Credential Display Component](#credential-display-component)

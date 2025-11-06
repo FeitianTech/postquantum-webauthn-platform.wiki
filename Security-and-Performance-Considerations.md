@@ -1,20 +1,5 @@
 # Security and Performance Considerations
 
-<cite>
-**Referenced Files in This Document**
-- [server/pqc.py](file://server/server/pqc.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-- [fido2/cose.py](file://fido2/cose.py)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/device_logs.py](file://server/server/device_logs.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h)
-- [requirements.txt](file://requirements.txt)
-- [pyproject.toml](file://pyproject.toml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Security Assumptions and Quantum Resistance](#security-assumptions-and-quantum-resistance)

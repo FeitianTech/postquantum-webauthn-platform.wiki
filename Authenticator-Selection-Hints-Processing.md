@@ -1,18 +1,5 @@
 # Authenticator Selection Hints Processing
 
-<cite>
-**Referenced Files in This Document**
-- [hints.js](file://server/server/static/scripts/advanced/hints.js)
-- [constants.js](file://server/server/static/scripts/advanced/constants.js)
-- [credential-utils.js](file://server/server/static/scripts/advanced/credential-utils.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [json-editor.js](file://server/server/static/scripts/advanced/json-editor.js)
-- [tab.html](file://server/server/static/templates/advanced/tab.html)
-- [main.js](file://server/server/static/scripts/main.js)
-- [attachments.py](file://server/server/attachments.py)
-- [advanced.py](file://server/server/routes/advanced.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

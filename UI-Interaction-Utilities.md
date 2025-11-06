@@ -1,18 +1,5 @@
 # UI Interaction Utilities
 
-<cite>
-**Referenced Files in This Document**
-- [ui.js](file://server/server/static/scripts/shared/ui.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [navigation.js](file://server/server/static/scripts/shared/navigation.js)
-- [loader.js](file://server/server/static/scripts/shared/loader.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [main.js](file://server/server/static/scripts/main.js)
-- [modals.css](file://server/server/static/styles/shared/modals.css)
-- [registration-result.html](file://server/server/static/templates/shared/modals/registration-result.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

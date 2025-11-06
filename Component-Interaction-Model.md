@@ -1,18 +1,5 @@
 # Component Interaction Model
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/startup.py](file://server/server/startup.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/server.py](file://fido2/server.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

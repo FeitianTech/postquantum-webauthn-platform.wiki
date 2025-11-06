@@ -1,18 +1,5 @@
 # Shared Client Utilities
 
-<cite>
-**Referenced Files in This Document**
-- [webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-- [state.js](file://server/server/static/scripts/shared/state.js)
-- [ui.js](file://server/server/static/scripts/shared/ui.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [loader.js](file://server/server/static/scripts/shared/loader.js)
-- [navigation.js](file://server/server/static/scripts/shared/navigation.js)
-- [local-storage.js](file://server/server/static/scripts/shared/local-storage.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [WebAuthn JSON Browser Ponyfill](#webauthn-json-browser-ponyfill)

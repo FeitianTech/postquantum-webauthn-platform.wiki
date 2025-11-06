@@ -1,15 +1,5 @@
 # MDS3 Implementation
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/mds3.py](file://fido2/mds3.py)
-- [tests/test_mds3.py](file://tests/test_mds3.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/config.py](file://server/server/config.py)
-- [scripts/update_mds_snapshot.py](file://scripts/update_mds_snapshot.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

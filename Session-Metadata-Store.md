@@ -1,15 +1,5 @@
 # Session Metadata Store
 
-<cite>
-**Referenced Files in This Document**
-- [session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [metadata.py](file://server/server/metadata.py)
-- [config.py](file://server/server/config.py)
-- [cloud_storage.py](file://server/server/cloud_storage.py)
-- [storage.py](file://server/server/storage.py)
-- [test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

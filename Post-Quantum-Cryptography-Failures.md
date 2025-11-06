@@ -1,20 +1,5 @@
 # Post-Quantum Cryptography Failures
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [fido2/features.py](file://fido2/features.py)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [fido2/attestation/base.py](file://fido2/attestation/base.py)
-- [fido2/attestation/packed.py](file://fido2/attestation/packed.py)
-- [server/server/config.py](file://server/server/config.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/common.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/common.h)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqs.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqs.h)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

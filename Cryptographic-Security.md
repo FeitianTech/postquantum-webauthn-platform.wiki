@@ -1,16 +1,5 @@
 # Cryptographic Security
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cose.py](file://fido2/cose.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig.h)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [requirements.txt](file://requirements.txt)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Hybrid Signature Scheme Architecture](#hybrid-signature-scheme-architecture)

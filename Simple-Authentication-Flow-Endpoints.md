@@ -1,17 +1,5 @@
 # Simple Authentication Flow Endpoints
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/static/scripts/simple/auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [server/server/static/scripts/shared/local-storage.js](file://server/server/static/scripts/shared/local-storage.js)
-- [server/server/static/templates/simple/tab.html](file://server/server/static/templates/simple/tab.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Architecture Overview](#architecture-overview)

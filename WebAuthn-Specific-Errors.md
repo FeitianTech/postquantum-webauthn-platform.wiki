@@ -1,16 +1,5 @@
 # WebAuthn-Specific Errors
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/client/__init__.py](file://fido2/client/__init__.py)
-- [fido2/ctap1.py](file://fido2/ctap1.py)
-- [fido2/ctap2/bio.py](file://fido2/ctap2/bio.py)
-- [fido2/pcsc.py](file://fido2/pcsc.py)
-- [tests/test_ctap2.py](file://tests/test_ctap2.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CTAP2 Error System](#ctap2-error-system)

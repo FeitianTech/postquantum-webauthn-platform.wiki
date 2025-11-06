@@ -1,18 +1,5 @@
 # HID Communication Failures
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/hid/base.py](file://fido2/hid/base.py)
-- [fido2/hid/linux.py](file://fido2/hid/linux.py)
-- [fido2/hid/windows.py](file://fido2/hid/windows.py)
-- [fido2/hid/macos.py](file://fido2/hid/macos.py)
-- [fido2/ctap2/base.py](file://fido2/ctap2/base.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/client/__init__.py](file://fido2/client/__init__.py)
-- [fido2/client/windows.py](file://fido2/client/windows.py)
-- [tests/test_hid.py](file://tests/test_hid.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [HID Communication Architecture](#hid-communication-architecture)

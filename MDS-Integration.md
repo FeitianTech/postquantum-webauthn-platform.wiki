@@ -1,17 +1,5 @@
 # Metadata Service (MDS) Integration
 
-<cite>
-**Referenced Files in This Document**   
-- [mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [mds-lazy-loader.js](file://server/server/static/scripts/advanced/mds-lazy-loader.js)
-- [mds-dropdown.js](file://server/server/static/scripts/advanced/mds-dropdown.js)
-- [mds-utils.js](file://server/server/static/scripts/advanced/mds-utils.js)
-- [mds-constants.js](file://server/server/static/scripts/advanced/mds-constants.js)
-- [metadata.py](file://server/server/metadata.py)
-- [general.py](file://server/server/routes/general.py)
-- [credential-display.js](file://server/server/static/scripts/advanced/credential-display.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [MDS Data Loading and Caching](#mds-data-loading-and-caching)

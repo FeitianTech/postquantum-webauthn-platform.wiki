@@ -1,17 +1,5 @@
 # ML-DSA Algorithm Integration
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cose.py](file://fido2/cose.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [requirements.txt](file://requirements.txt)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/oqsconfig.h)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [ML-DSA Architecture Overview](#ml-dsa-architecture-overview)

@@ -1,22 +1,5 @@
 # Template Structure
 
-<cite>
-**Referenced Files in This Document**   
-- [index.html](file://server/server/static/templates/index.html)
-- [simple/tab.html](file://server/server/static/templates/simple/tab.html)
-- [advanced/tab.html](file://server/server/static/templates/advanced/tab.html)
-- [decoder/tab.html](file://server/server/static/templates/decoder/tab.html)
-- [shared/header.html](file://server/server/static/templates/shared/header.html)
-- [shared/navigation.html](file://server/server/static/templates/shared/navigation.html)
-- [shared/analyze-browser.html](file://server/server/static/templates/shared/analyze-browser.html)
-- [shared/modals/credential-details.html](file://server/server/static/templates/shared/modals/credential-details.html)
-- [shared/modals/registration-result.html](file://server/server/static/templates/shared/modals/registration-result.html)
-- [shared/modals/decoder-raw.html](file://server/server/static/templates/shared/modals/decoder-raw.html)
-- [shared/modals/encoder-raw.html](file://server/server/static/templates/shared/modals/encoder-raw.html)
-- [advanced/mds-tab.html](file://server/server/static/templates/advanced/mds-tab.html)
-- [advanced/mds-content.html](file://server/server/static/templates/advanced/mds-content.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Main Application Shell](#main-application-shell)

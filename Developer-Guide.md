@@ -1,20 +1,5 @@
 # Developer Guide
 
-<cite>
-**Referenced Files in This Document**   
-- [pyproject.toml](file://pyproject.toml)
-- [requirements.txt](file://requirements.txt)
-- [server/pyproject.toml](file://server/pyproject.toml)
-- [Dockerfile](file://Dockerfile)
-- [cloudbuild.yaml](file://cloudbuild.yaml)
-- [render.yaml](file://render.yaml)
-- [README.adoc](file://README.adoc)
-- [tests/conftest.py](file://tests/conftest.py)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-- [server/server/app.py](file://server/server/app.py)
-- [fido2/__init__.py](file://fido2/__init__.py)
-</cite>
-
 ## Table of Contents
 1. [Development Environment Setup](#development-environment-setup)
 2. [Code Style and Standards](#code-style-and-standards)

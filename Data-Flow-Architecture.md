@@ -1,23 +1,5 @@
 # Data Flow Architecture
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/cose.py](file://fido2/cose.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/ctap.py](file://fido2/ctap.py)
-- [fido2/server.py](file://fido2/server.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/pqc.py](file://server/server/pqc.py)
-- [tests/test_cbor.py](file://tests/test_cbor.py)
-- [tests/test_cose.py](file://tests/test_cose.py)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-- [tests/test_mldsa_registration_authentication.py](file://tests/test_mldsa_registration_authentication.py)
-- [prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h](file://prebuilt_liboqs/linux-x86_64/include/oqs/sig_ml_dsa.h)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)

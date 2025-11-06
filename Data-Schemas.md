@@ -1,19 +1,5 @@
 # Data Schemas
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/utils.py](file://fido2/utils.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/decoder/decode.py](file://server/server/decoder/decode.py)
-- [server/server/decoder/encode.py](file://server/server/decoder/encode.py)
-- [server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [tests/test_webauthn.py](file://tests/test_webauthn.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [JSON Schema Architecture](#json-schema-architecture)

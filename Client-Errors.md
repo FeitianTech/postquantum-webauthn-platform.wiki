@@ -1,18 +1,5 @@
 # Client-Side Error Handling in Post-Quantum WebAuthn Platform
 
-<cite>
-**Referenced Files in This Document**
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [forms.js](file://server/server/static/scripts/advanced/forms.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-- [hints.js](file://server/server/static/scripts/advanced/hints.js)
-- [tab.html](file://server/server/static/templates/simple/tab.html)
-- [tab.html](file://server/server/static/templates/advanced/tab.html)
-- [main.js](file://server/server/static/scripts/main.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Error Handling Architecture](#error-handling-architecture)

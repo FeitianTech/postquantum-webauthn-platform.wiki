@@ -1,19 +1,5 @@
 # Input Validation and Error Handling
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/cbor.py](file://fido2/cbor.py)
-- [fido2/webauthn.py](file://fido2/webauthn.py)
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/routes/advanced.py](file://server/server/routes/advanced.py)
-- [server/server/routes/simple.py](file://server/server/routes/simple.py)
-- [server/server/app.py](file://server/server/app.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/storage.py](file://server/server/storage.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [tests/test_cbor.py](file://tests/test_cbor.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [CBOR Message Validation](#cbor-message-validation)

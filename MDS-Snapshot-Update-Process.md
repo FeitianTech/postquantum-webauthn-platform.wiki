@@ -1,16 +1,5 @@
 # MDS Snapshot Update Process
 
-<cite>
-**Referenced Files in This Document**
-- [update_mds_snapshot.py](file://scripts/update_mds_snapshot.py)
-- [mds3.py](file://fido2/mds3.py)
-- [metadata.py](file://server/server/metadata.py)
-- [config.py](file://server/server/config.py)
-- [fido-mds3.verified.json.meta.json](file://server/server/static/fido-mds3.verified.json.meta.json)
-- [test_mds3.py](file://tests/test_mds3.py)
-- [test_metadata_bootstrap.py](file://tests/test_metadata_bootstrap.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

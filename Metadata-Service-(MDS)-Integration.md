@@ -1,18 +1,5 @@
 # Metadata Service (MDS) Integration
 
-<cite>
-**Referenced Files in This Document**
-- [fido2/mds3.py](file://fido2/mds3.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [scripts/update_mds_snapshot.py](file://scripts/update_mds_snapshot.py)
-- [server/server/attestation.py](file://server/server/attestation.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/static/scripts/advanced/mds.js](file://server/server/static/scripts/advanced/mds.js)
-- [server/server/static/scripts/advanced/mds-lazy-loader.js](file://server/server/static/scripts/advanced/mds-lazy-loader.js)
-- [tests/test_mds3.py](file://tests/test_mds3.py)
-- [tests/test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [MDS Architecture Overview](#mds-architecture-overview)

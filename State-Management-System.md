@@ -1,20 +1,5 @@
 # State Management System
 
-<cite>
-**Referenced Files in This Document**
-- [state.js](file://server/server/static/scripts/shared/state.js)
-- [local-storage.js](file://server/server/static/scripts/shared/local-storage.js)
-- [ui.js](file://server/server/static/scripts/shared/ui.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [main.js](file://server/server/static/scripts/main.js)
-- [username.js](file://server/server/static/scripts/shared/username.js)
-- [navigation.js](file://server/server/static/scripts/shared/navigation.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [credential-display.js](file://server/server/static/scripts/advanced/credential-display.js)
-- [credential-artifacts-client.js](file://server/server/static/scripts/shared/credential-artifacts-client.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

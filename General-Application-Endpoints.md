@@ -1,17 +1,5 @@
 # General Application Endpoints
 
-<cite>
-**Referenced Files in This Document**
-- [server/server/routes/general.py](file://server/server/routes/general.py)
-- [server/server/metadata.py](file://server/server/metadata.py)
-- [server/server/config.py](file://server/server/config.py)
-- [server/server/decoder/encode.py](file://server/server/decoder/encode.py)
-- [server/server/decoder/decode.py](file://server/server/decoder/decode.py)
-- [server/server/session_metadata_store.py](file://server/server/session_metadata_store.py)
-- [tests/test_metadata_bootstrap.py](file://tests/test_metadata_bootstrap.py)
-- [tests/test_metadata_sessions.py](file://tests/test_metadata_sessions.py)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Authentication and Session Management](#authentication-and-session-management)

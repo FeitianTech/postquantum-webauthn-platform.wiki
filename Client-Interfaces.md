@@ -1,19 +1,5 @@
 # Client Interfaces
 
-<cite>
-**Referenced Files in This Document**
-- [webauthn-json.browser-ponyfill.js](file://server/server/static/scripts/shared/webauthn-json.browser-ponyfill.js)
-- [auth-simple.js](file://server/server/static/scripts/simple/auth-simple.js)
-- [auth-advanced.js](file://server/server/static/scripts/advanced/auth-advanced.js)
-- [main.js](file://server/server/static/scripts/main.js)
-- [binary-utils.js](file://server/server/static/scripts/shared/binary-utils.js)
-- [status.js](file://server/server/static/scripts/shared/status.js)
-- [forms.js](file://server/server/static/scripts/advanced/forms.js)
-- [hints.js](file://server/server/static/scripts/advanced/hints.js)
-- [constants.js](file://server/server/static/scripts/advanced/constants.js)
-- [state.js](file://server/server/static/scripts/shared/state.js)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [WebAuthn Ponyfill Library](#webauthn-ponyfill-library)
